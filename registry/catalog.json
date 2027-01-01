@@ -1,0 +1,1177 @@
+{
+  "schema_version": 1,
+  "scope": "Portable directory, not installed or verified tool claims.",
+  "catalog_count": 90,
+  "entries": [
+    {
+      "id": "TinyFish/agency-market-sentiment",
+      "name": "agency-market-sentiment",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/enrich-list",
+      "name": "enrich-list",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/fill-web-form",
+      "name": "fill-web-form",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/find-leads",
+      "name": "find-leads",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/google-forms",
+      "name": "google-forms",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/job-applications",
+      "name": "job-applications",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/job-postings",
+      "name": "job-postings",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/listing-watch",
+      "name": "listing-watch",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/market-landscape",
+      "name": "market-landscape",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/meta-ads-campaign",
+      "name": "meta-ads-campaign",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/onboarding",
+      "name": "onboarding",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/product-prices",
+      "name": "product-prices",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/social-scout",
+      "name": "social-scout",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/trip-hunter",
+      "name": "trip-hunter",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "TinyFish/website-qa",
+      "name": "website-qa",
+      "category": "TinyFish",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-build-my-engineering-wiki",
+      "name": "notion-build-my-engineering-wiki",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-create-my-team-handbook",
+      "name": "notion-create-my-team-handbook",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-database-designer",
+      "name": "notion-database-designer",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-knowledge-capture",
+      "name": "notion-knowledge-capture",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-meeting-prep",
+      "name": "notion-meeting-prep",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-organize-my-semester",
+      "name": "notion-organize-my-semester",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-plan-marketing-campaigns",
+      "name": "notion-plan-marketing-campaigns",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-research-documentation",
+      "name": "notion-research-documentation",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-set-up-my-project",
+      "name": "notion-set-up-my-project",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-setup",
+      "name": "notion-setup",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-spec-to-implementation",
+      "name": "notion-spec-to-implementation",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Notion/notion-weekly-project-digest",
+      "name": "notion-weekly-project-digest",
+      "category": "Notion",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Metricool/metricool-best-time",
+      "name": "metricool-best-time",
+      "category": "Metricool",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Metricool/metricool-get-started",
+      "name": "metricool-get-started",
+      "category": "Metricool",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Metricool/metricool-insights",
+      "name": "metricool-insights",
+      "category": "Metricool",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/brand-identity",
+      "name": "brand-identity",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/business-contact-research",
+      "name": "business-contact-research",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/coupon-codes",
+      "name": "coupon-codes",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/design",
+      "name": "design",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/enrich-lead",
+      "name": "enrich-lead",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/fantasy-sports",
+      "name": "fantasy-sports",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/find-leads",
+      "name": "find-leads",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/firecrawl",
+      "name": "firecrawl",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/firecrawl-deep-research",
+      "name": "firecrawl-deep-research",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/flights-and-hotels",
+      "name": "flights-and-hotels",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/get-started",
+      "name": "get-started",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/job-postings",
+      "name": "job-postings",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/local-businesses",
+      "name": "local-businesses",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/markets-and-filings",
+      "name": "markets-and-filings",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/news-coverage",
+      "name": "news-coverage",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/prices-and-plans",
+      "name": "prices-and-plans",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/property-listings",
+      "name": "property-listings",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/read-docs",
+      "name": "read-docs",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/seo-audit",
+      "name": "seo-audit",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Firecrawl/video-transcripts",
+      "name": "video-transcripts",
+      "category": "Firecrawl",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Higgsfield/higgsfield",
+      "name": "higgsfield",
+      "category": "Higgsfield",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Higgsfield/website-builder",
+      "name": "website-builder",
+      "category": "Higgsfield",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Make/make-api-shell",
+      "name": "make-api-shell",
+      "category": "Make",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Make/make-scenario-building",
+      "name": "make-scenario-building",
+      "category": "Make",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Make/make-scenario-explore",
+      "name": "make-scenario-explore",
+      "category": "Make",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Make/make-scenario-operations",
+      "name": "make-scenario-operations",
+      "category": "Make",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Make/make-scenario-reference",
+      "name": "make-scenario-reference",
+      "category": "Make",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Composio/composio",
+      "name": "composio",
+      "category": "Composio",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Suno/make-a-song",
+      "name": "make-a-song",
+      "category": "Suno",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Google/google-docs",
+      "name": "google-docs",
+      "category": "Google",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Google/google-drive",
+      "name": "google-drive",
+      "category": "Google",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Google/google-drive-comments",
+      "name": "google-drive-comments",
+      "category": "Google",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Google/google-sheets",
+      "name": "google-sheets",
+      "category": "Google",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Google/google-slides",
+      "name": "google-slides",
+      "category": "Google",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/agent-browser",
+      "name": "Agent Browser",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/playwright-cli",
+      "name": "Playwright CLI",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/obscura",
+      "name": "Obscura",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/chromium",
+      "name": "Chromium",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/agent-reach",
+      "name": "Agent Reach",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/native-web-search",
+      "name": "Native Web Search",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/playwright-mcp",
+      "name": "Playwright MCP",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/headroom",
+      "name": "Headroom",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/openwhispr",
+      "name": "OpenWhispr",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/openproject",
+      "name": "OpenProject",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/chatwoot",
+      "name": "Chatwoot",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/pdfplumber",
+      "name": "PDF text extraction",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/pypdf",
+      "name": "PDF text extraction",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/pymupdf",
+      "name": "PDF text extraction",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/ffmpeg",
+      "name": "FFmpeg",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "External/blender-cli",
+      "name": "Blender CLI",
+      "category": "External",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Directory reference only; confirm official source, license, access and scope before use."
+      ]
+    },
+    {
+      "id": "Demo/search",
+      "name": "search",
+      "category": "synthetic",
+      "kind": "fixture",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Synthetic example only; not an actual tool."
+      ]
+    },
+    {
+      "id": "Demo/crawl",
+      "name": "crawl",
+      "category": "synthetic",
+      "kind": "fixture",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Synthetic example only; not an actual tool."
+      ]
+    },
+    {
+      "id": "Demo/storyboard",
+      "name": "storyboard",
+      "category": "synthetic",
+      "kind": "fixture",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Synthetic example only; not an actual tool."
+      ]
+    },
+    {
+      "id": "Demo/motion",
+      "name": "motion",
+      "category": "synthetic",
+      "kind": "fixture",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Synthetic example only; not an actual tool."
+      ]
+    },
+    {
+      "id": "Demo/premium-render",
+      "name": "premium-render",
+      "category": "synthetic",
+      "kind": "fixture",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Synthetic example only; not an actual tool."
+      ]
+    },
+    {
+      "id": "Demo/encode",
+      "name": "encode",
+      "category": "synthetic",
+      "kind": "fixture",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "Synthetic example only; not an actual tool."
+      ]
+    },
+    {
+      "id": "Optimus/optimus-orchestrator",
+      "name": "optimus-orchestrator",
+      "category": "orchestration",
+      "kind": "original_skill",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "skills/optimus-orchestrator/SKILL.md"
+      ]
+    },
+    {
+      "id": "Optimus/tool-evaluation",
+      "name": "tool-evaluation",
+      "category": "orchestration",
+      "kind": "original_skill",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "skills/tool-evaluation/SKILL.md"
+      ]
+    },
+    {
+      "id": "Optimus/workflow-qa",
+      "name": "workflow-qa",
+      "category": "orchestration",
+      "kind": "original_skill",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "skills/workflow-qa/SKILL.md"
+      ]
+    },
+    {
+      "id": "Optimus/evidence-reuse",
+      "name": "evidence-reuse",
+      "category": "orchestration",
+      "kind": "original_skill",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "skills/evidence-reuse/SKILL.md"
+      ]
+    }
+  ]
+}

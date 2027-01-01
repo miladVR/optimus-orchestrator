@@ -1,0 +1,217 @@
+{
+  "name": "Illustrative educational explainer workflow",
+  "demo": true,
+  "budget": {
+    "usd": 3,
+    "credits": 10
+  },
+  "max_serial_ms": 1000,
+  "min_project_quality": 90,
+  "min_project_reliability": 0.95,
+  "stages": [
+    {
+      "id": "research",
+      "task": "demo.research",
+      "depends_on": [],
+      "data_class": "public",
+      "min_quality": 88,
+      "candidates": [
+        {
+          "id": "search",
+          "tool_id": "Demo/search",
+          "task": "demo.research",
+          "version": "demo",
+          "location": "external",
+          "available": true,
+          "compatible": true,
+          "permissions_verified": true,
+          "safety_verified": true,
+          "quote_verified": true,
+          "evidence_kind": "synthetic",
+          "evidence_ref": "DEMO ONLY",
+          "metric_source": "hypothetical comparison, not actual pricing or performance",
+          "cost_upper": {
+            "usd": 0,
+            "credits": 0
+          },
+          "quality_floor": 90,
+          "reliability_floor": 0.99,
+          "duration_upper_ms": 100,
+          "output": "facts.v1",
+          "accepts": {}
+        },
+        {
+          "id": "crawl",
+          "tool_id": "Demo/crawl",
+          "task": "demo.research",
+          "version": "demo",
+          "location": "external",
+          "available": true,
+          "compatible": true,
+          "permissions_verified": true,
+          "safety_verified": true,
+          "quote_verified": true,
+          "evidence_kind": "synthetic",
+          "evidence_ref": "DEMO ONLY",
+          "metric_source": "hypothetical comparison, not actual pricing or performance",
+          "cost_upper": {
+            "usd": 0,
+            "credits": 1
+          },
+          "quality_floor": 100,
+          "reliability_floor": 0.99,
+          "duration_upper_ms": 150,
+          "output": "facts.v1",
+          "accepts": {}
+        }
+      ]
+    },
+    {
+      "id": "storyboard",
+      "task": "demo.storyboard",
+      "depends_on": [
+        "research"
+      ],
+      "data_class": "public",
+      "min_quality": 88,
+      "candidates": [
+        {
+          "id": "script",
+          "tool_id": "Demo/storyboard",
+          "task": "demo.storyboard",
+          "version": "demo",
+          "location": "local",
+          "available": true,
+          "compatible": true,
+          "permissions_verified": true,
+          "safety_verified": true,
+          "quote_verified": true,
+          "evidence_kind": "synthetic",
+          "evidence_ref": "DEMO ONLY",
+          "metric_source": "hypothetical comparison, not actual pricing or performance",
+          "cost_upper": {
+            "usd": 0,
+            "credits": 0
+          },
+          "quality_floor": 94,
+          "reliability_floor": 0.99,
+          "duration_upper_ms": 100,
+          "output": "story.v1",
+          "accepts": {
+            "research": [
+              "facts.v1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "render",
+      "task": "demo.render",
+      "depends_on": [
+        "storyboard"
+      ],
+      "data_class": "public",
+      "min_quality": 88,
+      "candidates": [
+        {
+          "id": "motion",
+          "tool_id": "Demo/motion",
+          "task": "demo.render",
+          "version": "demo",
+          "location": "local",
+          "available": true,
+          "compatible": true,
+          "permissions_verified": true,
+          "safety_verified": true,
+          "quote_verified": true,
+          "evidence_kind": "synthetic",
+          "evidence_ref": "DEMO ONLY",
+          "metric_source": "hypothetical comparison, not actual pricing or performance",
+          "cost_upper": {
+            "usd": 0,
+            "credits": 0
+          },
+          "quality_floor": 90,
+          "reliability_floor": 0.99,
+          "duration_upper_ms": 300,
+          "output": "mp4.v1",
+          "accepts": {
+            "storyboard": [
+              "story.v1"
+            ]
+          }
+        },
+        {
+          "id": "premium",
+          "tool_id": "Demo/premium-render",
+          "task": "demo.render",
+          "version": "demo",
+          "location": "external",
+          "available": true,
+          "compatible": true,
+          "permissions_verified": true,
+          "safety_verified": true,
+          "quote_verified": true,
+          "evidence_kind": "synthetic",
+          "evidence_ref": "DEMO ONLY",
+          "metric_source": "hypothetical comparison, not actual pricing or performance",
+          "cost_upper": {
+            "usd": 0.4,
+            "credits": 1
+          },
+          "quality_floor": 100,
+          "reliability_floor": 0.99,
+          "duration_upper_ms": 350,
+          "output": "mp4.v1",
+          "accepts": {
+            "storyboard": [
+              "story.v1"
+            ]
+          }
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "id": "delivery",
+      "task": "demo.delivery",
+      "depends_on": [
+        "render"
+      ],
+      "data_class": "public",
+      "min_quality": 88,
+      "candidates": [
+        {
+          "id": "encode",
+          "tool_id": "Demo/encode",
+          "task": "demo.delivery",
+          "version": "demo",
+          "location": "local",
+          "available": true,
+          "compatible": true,
+          "permissions_verified": true,
+          "safety_verified": true,
+          "quote_verified": true,
+          "evidence_kind": "synthetic",
+          "evidence_ref": "DEMO ONLY",
+          "metric_source": "hypothetical comparison, not actual pricing or performance",
+          "cost_upper": {
+            "usd": 0,
+            "credits": 0
+          },
+          "quality_floor": 98,
+          "reliability_floor": 0.99,
+          "duration_upper_ms": 100,
+          "output": "deliverable.v1",
+          "accepts": {
+            "render": [
+              "mp4.v1"
+            ]
+          }
+        }
+      ],
+      "required_output": "deliverable.v1"
+    }
+  ]
+}

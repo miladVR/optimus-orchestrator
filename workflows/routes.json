@@ -1,0 +1,94 @@
+{
+  "research": {
+    "keywords": [
+      "research",
+      "تحقیق",
+      "پژوهش"
+    ],
+    "stages": [
+      {
+        "task": "discover",
+        "candidates": [
+          "External/native-web-search",
+          "Firecrawl/firecrawl"
+        ]
+      },
+      {
+        "task": "verify",
+        "candidates": [
+          "Optimus/workflow-qa"
+        ]
+      }
+    ]
+  },
+  "software": {
+    "keywords": [
+      "software",
+      "website",
+      "code",
+      "وب سایت",
+      "برنامه نویسی"
+    ],
+    "stages": [
+      {
+        "task": "plan",
+        "candidates": [
+          "Optimus/optimus-orchestrator"
+        ]
+      },
+      {
+        "task": "test",
+        "candidates": [
+          "External/playwright-cli",
+          "Optimus/workflow-qa"
+        ]
+      }
+    ]
+  },
+  "media": {
+    "keywords": [
+      "video",
+      "animation",
+      "ویدیو",
+      "انیمیشن"
+    ],
+    "stages": [
+      {
+        "task": "plan",
+        "candidates": [
+          "Optimus/optimus-orchestrator"
+        ]
+      },
+      {
+        "task": "encode",
+        "candidates": [
+          "External/ffmpeg"
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "keywords": [
+      "pdf",
+      "document",
+      "سند",
+      "گزارش"
+    ],
+    "stages": [
+      {
+        "task": "extract",
+        "candidates": [
+          "External/pdfplumber",
+          "External/pypdf",
+          "External/pymupdf"
+        ]
+      },
+      {
+        "task": "verify",
+        "candidates": [
+          "Optimus/workflow-qa"
+        ]
+      }
+    ]
+  }
+}
