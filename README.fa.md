@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/optimus-icon.png" alt="Optimus Orchestrator emblem" width="180" />
+</p>
+
 # اپتیموس نسخه ۲
 اپتیموس هسته‌ای برای برنامه‌ریزی و انتخاب ترکیب ابزارهای هوش مصنوعی با درنظرگرفتن کیفیت، هزینه، زمان، امنیت و حریم خصوصی است.
 

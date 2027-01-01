@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/optimus-icon.png" alt="Optimus Orchestrator emblem" width="180" />
+</p>
+
 # Optimus Orchestrator v2
 **Evidence-driven AI skill orchestration, with quality, cost and privacy gates.**
 
