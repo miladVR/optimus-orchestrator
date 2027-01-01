@@ -44,7 +44,7 @@ flowchart LR
 | Ranking | 50/20/20/10 correctness / completion / speed / memory |
 | Safety | No automatic tool calls, no spend authorization, no personal data required |
 | Skills | Four original reusable agent instruction files |
-| Catalog | 119 entries including synthetic fixtures and external references; not installed or tested claims |
+| Catalog | 120 entries including synthetic fixtures and external references; not installed or tested claims |
 
 The three profiles prioritize quality, resource efficiency or a balanced mix. Real provider costs, quality, access and compatibility must be verified by users. Directory references are not external code, endorsements, licenses or subscriptions. The initial public cached registry is intentionally empty; add your own reviewed evidence locally.
 
@@ -63,3 +63,5 @@ Edit only the private copies of the registry files; use the same environment var
 Early public edition (v2 architecture preview). Python planner and test fixtures run locally; agent-guided execution depends on your environment. No hosted service, automatic execution engine, paid subscription, or guaranteed token savings.
 
 If this helps you build more reliable agent workflows, **star the repository** and share a reproducible example. Issues and PRs welcome. MIT license applies to original project material; third-party tools retain their own terms.
+
+[SEO Recovery & Optimization](docs/candidates/seo-recovery/SKILL.md): independent 20-step draft workflow, benchmark pending.
