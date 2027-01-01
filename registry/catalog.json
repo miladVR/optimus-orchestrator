@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Portable directory, not installed or verified tool claims.",
-  "catalog_count": 120,
+  "catalog_count": 121,
   "entries": [
     {
       "id": "TinyFish/agency-market-sentiment",
@@ -1807,6 +1807,28 @@
       "benchmark_status": "pending",
       "benchmark_requested_on": "2027-01-01",
       "candidate_scope": "Read-only organic click loss analysis and pre-approval recommendations"
+    },
+    {
+      "id": "External/copy-ai",
+      "name": "Copy.ai",
+      "category": "Sales & Marketing",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://www.copy.ai/",
+        "https://www.copy.ai/prices",
+        "docs/candidates/copy-ai.md"
+      ],
+      "source_url": "https://www.copy.ai/",
+      "source_identity": "official_vendor_website",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-02",
+      "candidate_scope": "Commercial GTM SaaS: workflow automation, lead enrichment and marketing content drafts; external access and cost unverified.",
+      "license_verified": false,
+      "release_pinned": false
     }
   ]
 }
