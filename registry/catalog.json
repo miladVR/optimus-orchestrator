@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Portable directory, not installed or verified tool claims.",
-  "catalog_count": 119,
+  "catalog_count": 120,
   "entries": [
     {
       "id": "TinyFish/agency-market-sentiment",
@@ -1790,6 +1790,23 @@
       "candidate_scope": "Interface design guidance",
       "license_verified": false,
       "release_pinned": false
+    },
+    {
+      "id": "Optimus/seo-recovery",
+      "name": "SEO Recovery & Optimization",
+      "category": "SEO",
+      "kind": "original_skill",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "docs/candidates/seo-recovery/SKILL.md",
+        "Original candidate workflow inspired by public caption; no benchmark performed."
+      ],
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Read-only organic click loss analysis and pre-approval recommendations"
     }
   ]
 }
