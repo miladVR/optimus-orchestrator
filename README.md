@@ -44,9 +44,12 @@ flowchart LR
 | Ranking | 50/20/20/10 correctness / completion / speed / memory |
 | Safety | No automatic tool calls, no spend authorization, no personal data required |
 | Skills | Four original reusable agent instruction files |
-| Catalog | 90 entries including synthetic fixtures and external references; not installed or tested claims |
+| Catalog | 119 entries including synthetic fixtures and external references; not installed or tested claims |
 
 The three profiles prioritize quality, resource efficiency or a balanced mix. Real provider costs, quality, access and compatibility must be verified by users. Directory references are not external code, endorsements, licenses or subscriptions. The initial public cached registry is intentionally empty; add your own reviewed evidence locally.
+
+## Candidate skills awaiting evaluation
+The [January 2027 candidate intake](docs/candidates/2027-01-01-skill-intake.md) lists 30 public skill/tool repositories, including one existing reference. All newly added references are pending testing, unranked and uninstalled. They are not automatically approved for execution.
 
 ## Keep your own evidence private
 ```bash

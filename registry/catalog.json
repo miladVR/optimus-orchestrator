@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Portable directory, not installed or verified tool claims.",
-  "catalog_count": 90,
+  "catalog_count": 119,
   "entries": [
     {
       "id": "TinyFish/agency-market-sentiment",
@@ -897,8 +897,17 @@
       "version": null,
       "score": null,
       "evidence": [
-        "Directory reference only; confirm official source, license, access and scope before use."
-      ]
+        "Directory reference only; confirm official source, license, access and scope before use.",
+        "https://github.com/Panniantong/Agent-Reach",
+        "Public source identified; new functional evaluation deferred."
+      ],
+      "source_url": "https://github.com/Panniantong/Agent-Reach",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Web research and source access",
+      "license_verified": false,
+      "release_pinned": false
     },
     {
       "id": "External/native-web-search",
@@ -1172,6 +1181,615 @@
       "evidence": [
         "skills/evidence-reuse/SKILL.md"
       ]
+    },
+    {
+      "id": "External/rea",
+      "name": "REA",
+      "category": "Reverse engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/morluto/rea",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/morluto/rea",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Authorized inspection and software analysis",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/matt-pocock-skills",
+      "name": "Matt Pocock's Skills",
+      "category": "Software engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/mattpocock/skills",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Engineering workflows",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/superpowers",
+      "name": "Superpowers",
+      "category": "Software engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/obra/superpowers",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/obra/superpowers",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Development planning and review workflows",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/ecc",
+      "name": "ECC",
+      "category": "Software engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/affaan-m/ECC",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/affaan-m/ECC",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Coding-agent workflow collection",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/karpathy-skills",
+      "name": "Karpathy Skills",
+      "category": "Software engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/multica-ai/andrej-karpathy-skills",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Karpathy-inspired coding guidance",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/ponytail",
+      "name": "Ponytail",
+      "category": "Resource efficiency",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/DietrichGebert/ponytail",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/DietrichGebert/ponytail",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Lean implementation guidance",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/anthropic-skills",
+      "name": "Anthropic's Skills",
+      "category": "Agent skills",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/anthropics/skills",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/anthropics/skills",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "General-purpose skill collection",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/the-agency",
+      "name": "The Agency",
+      "category": "Agent orchestration",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/msitarzewski/agency-agents",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/msitarzewski/agency-agents",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Role-specific agent instructions",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "category": "UI/UX",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Interface design guidance",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/graphify",
+      "name": "Graphify",
+      "category": "Code understanding",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/Graphify-Labs/graphify",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/Graphify-Labs/graphify",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Codebase knowledge graphs",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/awesome-design-md",
+      "name": "Awesome DESIGN.md",
+      "category": "UI/UX",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/VoltAgent/awesome-design-md",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/VoltAgent/awesome-design-md",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Design-system reference collection",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/gstack",
+      "name": "gstack",
+      "category": "Software engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/garrytan/gstack",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/garrytan/gstack",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Review and delivery workflows",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/taste-skill",
+      "name": "Taste Skill",
+      "category": "UI/UX",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/Leonxlnx/taste-skill",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/Leonxlnx/taste-skill",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Frontend design guidance",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/impeccable",
+      "name": "Impeccable",
+      "category": "UI/UX",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/pbakaus/impeccable",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Interface critique and refinement",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/caveman",
+      "name": "Caveman",
+      "category": "Resource efficiency",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/JuliusBrussee/caveman",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/JuliusBrussee/caveman",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Concise agent communication",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/addy-osmani-skills",
+      "name": "Addy Osmani's Skills",
+      "category": "Software engineering",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/addyosmani/agent-skills",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/addyosmani/agent-skills",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Engineering skill collection",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/hyperframes",
+      "name": "HyperFrames",
+      "category": "Media production",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/heygen-com/hyperframes",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Code-based video composition",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/archify",
+      "name": "Archify",
+      "category": "Architecture visualization",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/tt-a1i/archify",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/tt-a1i/archify",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Interactive diagrams and architecture exploration",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/claude-mem",
+      "name": "Claude-Mem",
+      "category": "Agent memory",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/thedotmack/claude-mem",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/thedotmack/claude-mem",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Persistent coding-agent context",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/understand-anything",
+      "name": "Understand Anything",
+      "category": "Code understanding",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/KnowifyLab/Understand-Anything",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/KnowifyLab/Understand-Anything",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Interactive code understanding",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/openmontage",
+      "name": "OpenMontage",
+      "category": "Media production",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/OpenMontageInc/OpenMontage",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/OpenMontageInc/OpenMontage",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Video production workflow",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/career-ops",
+      "name": "Career Ops",
+      "category": "Career",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/career-ops-hq/career-ops",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/career-ops-hq/career-ops",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Career workflows",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/security-audit",
+      "name": "Security Audit",
+      "category": "Security",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/cloudflare/security-audit-skill",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/cloudflare/security-audit-skill",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Authorized code security review",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/last30days",
+      "name": "last30days",
+      "category": "Research",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/mvanhorn/last30days-skill",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Recent-topic research",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/ppt-master",
+      "name": "PPT Master",
+      "category": "Media production",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/hugohe3/ppt-master",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/hugohe3/ppt-master",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Slide-deck production",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/humanizer",
+      "name": "Humanizer",
+      "category": "Writing",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/blader/humanizer",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/blader/humanizer",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Text editing",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/diagram-design",
+      "name": "Diagram Design",
+      "category": "Architecture visualization",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/cathrynlavery/diagram-design",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Diagram design",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/ai-job-search",
+      "name": "AI Job Search",
+      "category": "Career",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/ai-job-search-dev/ai-job-search",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Job-search workflows",
+      "license_verified": false,
+      "release_pinned": false
+    },
+    {
+      "id": "External/hallmark",
+      "name": "Hallmark",
+      "category": "UI/UX",
+      "kind": "external_reference",
+      "status": "documented",
+      "availability": "unknown",
+      "version": null,
+      "score": null,
+      "evidence": [
+        "https://github.com/Nutlope/hallmark",
+        "Candidate directory entry; no functional or security audit performed. Verify exact revision, license, access, cost and scope before installation or use."
+      ],
+      "source_url": "https://github.com/Nutlope/hallmark",
+      "source_identity": "matched_public_repository",
+      "benchmark_status": "pending",
+      "benchmark_requested_on": "2027-01-01",
+      "candidate_scope": "Interface design guidance",
+      "license_verified": false,
+      "release_pinned": false
     }
   ]
 }
